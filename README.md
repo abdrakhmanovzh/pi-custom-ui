@@ -4,7 +4,7 @@ A compact, low-noise UI package for [pi](https://github.com/earendil-works/pi). 
 
 ## What it changes
 
-- Replaces the startup help block with a centered π made from digits of pi
+- Replaces the startup help block with a compact centered π
 - Uses a borderless editor with a blue vertical rail
 - Adds breathing room around the editor and footer
 - Replaces the default multi-line footer with one compact row containing:
@@ -63,4 +63,3 @@ pi-custom-ui/
 - A recent version of pi with extension and package support
 - A terminal with Unicode and true-color support
 
-The header falls back to a compact `π` mark on terminals narrower than 48 columns.

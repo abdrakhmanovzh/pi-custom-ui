@@ -23,30 +23,20 @@ export default function (pi: ExtensionAPI) {
 
     ctx.ui.setHeader((_tui, theme) => {
       const logo = [
-        "314159265358979323846264338327950288419716939937510",
-        "  58209749445923078164062862089986280348253421170679",
-        "       82148086                  51328230",
-        "       66470938                  44609550",
-        "       58223172                  53594081",
-        "       28481117                  45028410",
-        "       27019385                  21105559",
-        "       64462294                  89549303",
-        "       81964428                  81097566",
-        "       59334461                  28475648",
+        "███████████",
+        "  ██   ██  ",
+        "  ██   ██  ",
+        "  ██   ██  ",
+        "  ██   ██  ",
       ];
 
       return {
         render(width: number): string[] {
-          if (width < 48) {
-            const mark = theme.fg("accent", theme.bold("π"));
-            return ["", " ".repeat(Math.max(0, Math.floor((width - 1) / 2))) + mark, ""];
-          }
-
           return [
             "",
             ...logo.map((line) => {
               const padding = " ".repeat(Math.max(0, Math.floor((width - visibleWidth(line)) / 2)));
-              return padding + theme.bold(theme.fg("accent", line));
+              return padding + theme.fg("accent", line);
             }),
             "",
           ];
